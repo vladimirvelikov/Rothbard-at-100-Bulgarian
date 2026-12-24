@@ -21,7 +21,7 @@ Conventions:
 | contract | 60 | договор | |
 | welfare | 52 | благосъстояние | Context decides: "welfare state" = социална държава. |
 | democracy | 47 | демокрация | |
-| fiat (money) | 44 | фиатни (пари) / пари без покритие | `[CHECK: "фиатни пари" or "книжни пари без покритие"?]` |
+| fiat (money) | 44 | напечатани (пари) | Vlado’s coined term: „напечатани пари“ for *fiat money* and „напечатан/а/о/и“ for regime compounds (*fiat era*, *fiat plantation*, *fiat economists*). Keep „декрет“ for the 3 legal uses (*legislative/administrative fiat*). |
 | a priori | 34 | a priori (italic, Latin kept) | |
 | aggression | 27 | агресия | |
 | classical liberal(ism) | 27 | класически либерал(изъм) | |
@@ -32,11 +32,11 @@ Conventions:
 | arbitration | 24 | арбитраж | |
 | anarcho-capitalism | 23 | анархо-капитализъм | |
 | voluntary | 23 | доброволен | |
-| self-ownership | 21 | самособственост | `[CHECK: "самособственост" or "собственост върху себе си"?]` |
+| self-ownership | 21 | собственост върху самия себе си / собственик на самия себе си | Confirmed by Vlado (noun / person). |
 | laissez-faire | 19 | laissez-faire (italic) | Or „свободна стопанска инициатива“ in running prose. `[CHECK]` |
-| argumentation ethics | 18 | аргументационна етика | `[CHECK]` |
+| argumentation ethics | 18 | етика на аргументацията | Confirmed by Vlado. |
 | natural law | 17 | естествено право | |
-| homestead(ing) | 15 | първоначално присвояване | `[CHECK: common Bulgarian rendering?]` |
+| homestead(ing) | 15 | първоначално влизане във владение | Confirmed by Vlado (note *homesteading* in parentheses at first use). |
 | business cycle | 15 | стопански цикъл | Bulgarian Wikipedia uses „стопански цикъл“. |
 | kritarchy | 15 | критархия | `[CHECK]` |
 | entrepreneur | 15 | предприемач | |
@@ -68,7 +68,7 @@ Latin citation words in footnotes and bibliography (*ibid.*, *idem*, *et al.*, *
 |---|---|---|
 | Murray N. Rothbard | Мъри Н. Ротбард | Form used by Bulgarian editions and Wikipedia. |
 | Ludwig von Mises | Лудвиг фон Мизес | |
-| Hans-Hermann Hoppe | Ханс-Херман Хопе | Bulgarian editions spell it „Хоппе“ (double п). `[CHECK: Хопе or Хоппе?]` |
+| Hans-Hermann Hoppe | Ханс-Херман Хопе | Confirmed by Vlado (single п). |
 | Carl Menger | Карл Менгер | |
 | Eugen von Böhm-Bawerk | Ойген фон Бьом-Баверк | |
 | Frédéric Bastiat | Фредерик Бастиа | Form used on helikon.bg. |
@@ -76,9 +76,9 @@ Latin citation words in footnotes and bibliography (*ibid.*, *idem*, *et al.*, *
 | F. A. Hayek | Ф. А. Хайек | |
 | Ayn Rand | Айн Ранд | |
 | Lew / Llewellyn H. Rockwell | Лу Рокуел / Луелин Х. Рокуел | `[CHECK]` |
-| Stephan Kinsella | Стивън Кинсела | `[CHECK: Стефан?]` |
+| Stephan Kinsella | Стефа̀н Кинсела | Confirmed by Vlado (always with Bulgarian grave accent on а: „Стефа̀н“). |
 | Jörg Guido Hülsmann | Йорг Гуидо Хюлсман | `[CHECK]` |
-| Gülçin Imre Hoppe | Гюлчин Имре Хопе | `[CHECK]` |
+| Gülçin Imre Hoppe | Гюлчин Имре Хопе | Single п to match Хопе. `[CHECK: Гюлчин Имре]` |
 | Property and Freedom Society (PFS) | Общество „Собственост и свобода“ (ОСС) | `[CHECK: translate the name, or keep "Property and Freedom Society"?]` |
 | Ludwig von Mises Institute | Институт „Лудвиг фон Мизес“ | |
 | Contributors | see list below | |
