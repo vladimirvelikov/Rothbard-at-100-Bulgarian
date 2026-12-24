@@ -1,0 +1,14 @@
+# large source binaries (the source PDF is 8.5 MB) stay local
+source/*.pdf
+source/*.zip
+source/*.epub
+source/*.docx
+*.pdf
+!exports/*.pdf
+# build caches
+__pycache__/
+*.pyc
+.cache/
+.DS_Store
+# temporary export builds
+exports/tmp/

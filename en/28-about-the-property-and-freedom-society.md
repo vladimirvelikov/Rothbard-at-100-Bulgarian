@@ -1,0 +1,11 @@
+# About the Property and Freedom Society
+
+The Property and Freedom Society (PFS) was established in 2006 at the initiative of world-renowned libertarian philosopher and Austrian economist Hans-Hermann Hoppe (hanshoppe.com). The Inaugural Meeting and subsequent annual meetings have been held at the Hotel Karia Princess in Bodrum, Turkey. Programs and video of previous presentations are available on its website at www.propertyandfreedom.org.
+
+The PFS is an international society for the promotion of “Austro- Libertarianism,” the economic and social philosophy most prominently represented during the 20th century by the Austrian economist Ludwig von Mises and his leading American student Murray N. Rothbard, and tying back to the 19th century French economists Frederic Bastiat and Gustave de Molinari.
+
+As such, the PFS stands for an **uncompromising intellectual radicalism**: for justly acquired private property, freedom of contract, freedom of association—which logically implies the right to not associate with, or to discriminate against—anyone in one’s personal and business relations—and unconditional free trade. It condemns imperialism and militarism and their fomenters, and champions peace. In the words of Professor Hoppe in 2010, at the Fifth Annual Meeting:
+
+> After the first meeting, 5 years ago, here at the Karia Princess, my plan became more specific still. Inspired by the charm of the place and its beautiful garden, I decided to adopt the model of a salon for the Property And Freedom Society and its meetings. The dictionary defines a salon as “a gathering of intellectual, social, political, and cultural elites under the roof of an inspiring hostess or host, partly to amuse one another and partly to refine their taste and increase their knowledge through conversation.” Take the “political” out of this definition—and there you have it what I have tried to accomplish for the last few years, together with Gülcin, my wife and fellow Misesian, without whose support none of this would be possible: to be hostess and host to a grand and extended annual salon, and to make it, with your help, the most attractive and illustrious salon there is.
+
+For more information, see https://propertyandfreedom.org/about.
