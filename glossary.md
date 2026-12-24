@@ -79,7 +79,7 @@ Latin citation words in footnotes and bibliography (*ibid.*, *idem*, *et al.*, *
 | Stephan Kinsella | Стефа̀н Кинсела | Confirmed by Vlado (always with Bulgarian grave accent on а: „Стефа̀н“). |
 | Jörg Guido Hülsmann | Йорг Гуидо Хюлзман | Confirmed by Vlado. |
 | Gülçin Imre Hoppe | Гюлчин Имре Хопе | Confirmed (single п to match Хопе). |
-| Property and Freedom Society (PFS) | Общество за собственост и свобода | Confirmed by Vlado. |
+| Property and Freedom Society (PFS) | Общество за собственост и свобода (ОСС) | Confirmed by Vlado; spell out at first mention, then „ОСС“ where the English uses PFS. |
 | Ludwig von Mises Institute | Институт „Лудвиг фон Мизес“ | |
 | Contributors | see list below | |
 
