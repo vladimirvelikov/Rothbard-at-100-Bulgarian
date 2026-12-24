@@ -1,6 +1,6 @@
-# Glossary (draft for Vlado’s sign-off)
+# Glossary
 
-Status: **draft, not yet approved.** Nothing in `bg/` should be translated before Vlado signs off on this file and `style.md`.
+Status: **approved by Vlado (2026-12-24).**
 
 Conventions:
 - Counts are **measured** with `grep -oi` over all `en/*.md` files (case-insensitive, substring match), so they include footnotes and the bibliography.
@@ -14,7 +14,7 @@ Conventions:
 | libertarian / libertarianism | 461 | либертарианец / либертарианство | Standard in Bulgarian editions (e.g. blurb of *Анатомия на държавата и други есета*). |
 | Austrian (economics, school) | 201 | австрийски (икономикс / школа) | |
 | praxeology, praxeological | 96 | праксеология, праксеологичен | Used in the Bulgarian Wikipedia article on *Човешкото действие*. |
-| human action | 74 | човешко действие / човешката дейност | Book title: *Човешкото действие*. `[CHECK: in running text, "действие" or "дейност"?]` |
+| human action | 74 | човешки действия | Confirmed by Vlado for running text. Book title stays *Човешкото действие*. |
 | property rights | 75 | права на собственост | |
 | private property | 60 | частна собственост | |
 | socialism | 65 | социализъм | |
@@ -25,7 +25,7 @@ Conventions:
 | a priori | 34 | a priori (italic, Latin kept) | |
 | aggression | 27 | агресия | |
 | classical liberal(ism) | 27 | класически либерал(изъм) | |
-| calculation (economic) | 27 | (икономическа) калкулация | `[CHECK: "калкулация" or "изчисление"?]` |
+| calculation (economic) | 27 | (икономическа) сметка | Confirmed by Vlado („икономическа сметка“). |
 | monopoly | 25 | монопол | |
 | interventionism | 25 | интервенционизъм | |
 | free market | 25 | свободен пазар | |
@@ -33,12 +33,12 @@ Conventions:
 | anarcho-capitalism | 23 | анархо-капитализъм | |
 | voluntary | 23 | доброволен | |
 | self-ownership | 21 | собственост върху самия себе си / собственик на самия себе си | Confirmed by Vlado (noun / person). |
-| laissez-faire | 19 | laissez-faire (italic) | Or „свободна стопанска инициатива“ in running prose. `[CHECK]` |
+| laissez-faire | 19 | свобода на инициативата | Confirmed by Vlado; add (*laissez-faire*) in parentheses at first mention. |
 | argumentation ethics | 18 | етика на аргументацията | Confirmed by Vlado. |
 | natural law | 17 | естествено право | |
 | homestead(ing) | 15 | първоначално влизане във владение | Confirmed by Vlado (note *homesteading* in parentheses at first use). |
 | business cycle | 15 | стопански цикъл | Bulgarian Wikipedia uses „стопански цикъл“. |
-| kritarchy | 15 | критархия | `[CHECK]` |
+| kritarchy | 15 | критархия | Confirmed by Vlado; explain briefly at first mention („управление на съдии“ / „ред, основан на съдийско право“). |
 | entrepreneur | 15 | предприемач | |
 | fractional(-reserve) | 14 | частичен (резерв) | |
 | revisionist / revisionism | 14 | ревизионист / ревизионизъм | |
@@ -46,19 +46,19 @@ Conventions:
 | time preference | 9 | времево предпочитание | |
 | non-aggression (principle) | 8 | (принцип на) ненападение | |
 | communism | 8 | комунизъм | |
-| Old Right | 7 | Старата десница | `[CHECK]` |
+| Old Right | 7 | старата десница | Confirmed by Vlado (lowercase unless starting a sentence). |
 | law merchant | 7 | търговско право (lex mercatoria) | Keep *lex mercatoria* where the book uses it. |
 | natural order | 7 | естествен ред | |
 | action axiom | 6 | аксиома на действието | |
 | natural rights | 6 | естествени права | |
-| secession | 6 | отделяне / сецесия | `[CHECK]` |
+| secession | 6 | сецесия | Confirmed by Vlado. |
 | value-free | 4 | ценностно неутрален | |
 | wertfrei | 3 | *wertfrei* (German kept, italic) | |
 | private law society | 4 | общество на частното право | Used in the Bulgarian Hoppe text on hanshoppe.com („общество на частното право“). |
 | gold standard | 4 | златен стандарт | |
-| Festschrift | 5 | *Festschrift* (kept, italic), explained at first use | Or „сборник в чест на“. `[CHECK]` |
+| Festschrift | 5 | юбилеен сборник | Confirmed by Vlado. |
 | Gedenkschrift | 1 | *Gedenkschrift* (kept, italic) | |
-| title-transfer theory of contract | 8 | теория на договора като прехвърляне на собственост | `[CHECK]` |
+| title-transfer theory of contract | 8 | (English citation only) | Appears only inside English footnote citations and bibliography; stays in English. |
 
 Latin citation words in footnotes and bibliography (*ibid.*, *idem*, *et al.*, *et pass.*, *et seq.*, *qua*, *passim*) stay in Latin italics, as in the English.
 
@@ -75,15 +75,15 @@ Latin citation words in footnotes and bibliography (*ibid.*, *idem*, *et al.*, *
 | Gustave de Molinari | Гюстав дьо Молинари | |
 | F. A. Hayek | Ф. А. Хайек | |
 | Ayn Rand | Айн Ранд | |
-| Lew / Llewellyn H. Rockwell | Лу Рокуел / Луелин Х. Рокуел | `[CHECK]` |
+| Lew / Llewellyn H. Rockwell | Лю Рокуел / Люълин Х. Рокуел | Confirmed by Vlado. |
 | Stephan Kinsella | Стефа̀н Кинсела | Confirmed by Vlado (always with Bulgarian grave accent on а: „Стефа̀н“). |
-| Jörg Guido Hülsmann | Йорг Гуидо Хюлсман | `[CHECK]` |
-| Gülçin Imre Hoppe | Гюлчин Имре Хопе | Single п to match Хопе. `[CHECK: Гюлчин Имре]` |
-| Property and Freedom Society (PFS) | Общество „Собственост и свобода“ (ОСС) | `[CHECK: translate the name, or keep "Property and Freedom Society"?]` |
+| Jörg Guido Hülsmann | Йорг Гуидо Хюлзман | Confirmed by Vlado. |
+| Gülçin Imre Hoppe | Гюлчин Имре Хопе | Confirmed (single п to match Хопе). |
+| Property and Freedom Society (PFS) | Общество за собственост и свобода | Confirmed by Vlado. |
 | Ludwig von Mises Institute | Институт „Лудвиг фон Мизес“ | |
 | Contributors | see list below | |
 
-Contributors, proposed: Jeffrey F. Barr → Джефри Ф. Бар; Thomas J. DiLorenzo → Томас Дж. Дилоренцо; Douglas E. French → Дъглас Е. Френч; Lee I. Iglody → Лий И. Иглоди; Thomas Jacob → Томас Якоб; Jeffrey A. Tucker → Джефри А. Тъкър; Saifedean Ammous → Саифедин Амус `[CHECK]`; Juan Fernando Carpio → Хуан Фернандо Карпио; Fernando Fiori Chiocca → Фернандо Фиори Киока; Jeff Deist → Джеф Дайст; David Dürr → Давид Дюр; Alessandro Fusillo → Алесандро Фузило; Sean Gabb → Шон Габ; David Howden → Дейвид Хаудън; Thorsten Polleit → Торстен Полайт; Josef Šíma → Йозеф Шима; Rahim Taghizadegan → Рахим Тагизадеган `[CHECK]`.
+Contributors, proposed: Jeffrey F. Barr → Джефри Ф. Бар; Thomas J. DiLorenzo → Томас Дж. Дилоренцо; Douglas E. French → Дъглас Е. Френч; Lee I. Iglody → Лий И. Иглоди; Thomas Jacob → Томас Якоб; Jeffrey A. Tucker → Джефри А. Тъкър; Saifedean Ammous → Сайфедин Амус; Juan Fernando Carpio → Хуан Фернандо Карпио; Fernando Fiori Chiocca → Фернандо Фиори Киока; Jeff Deist → Джеф Дайст; David Dürr → Давид Дюр; Alessandro Fusillo → Алесандро Фузило; Sean Gabb → Шон Габ; David Howden → Дейвид Хаудън; Thorsten Polleit → Торстен Полайт; Josef Šíma → Йозеф Шима; Rahim Taghizadegan → Рахим Тагизадеган.
 
 Rule: names of people are transliterated in running text. Names inside English bibliographic citations stay in Latin script (see `style.md`).
 

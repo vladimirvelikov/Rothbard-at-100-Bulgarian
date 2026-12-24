@@ -1,6 +1,6 @@
-# Style guide (draft for Vlado’s sign-off)
+# Style guide
 
-Status: **draft, not yet approved.**
+Status: **approved by Vlado (2026-12-24).**
 
 ## 1. Structure: 1:1 with the English
 
@@ -16,8 +16,8 @@ Status: **draft, not yet approved.**
 
 - English bibliographic citations (author, *title*, publisher, year, page, URL) stay **unchanged and in English**, in footnotes and in `26-bibliography.md`.
 - Only the surrounding prose of a footnote is translated ("See", "quoted in", "emphasis added" → „Вж.“, „цитирано в“, „курсивът е добавен“).
-- Book and article titles mentioned in running text are translated only if a confirmed Bulgarian edition exists (see `glossary.md`); otherwise keep the English title in italics and optionally add a Bulgarian rendering in brackets at first mention. `[CHECK: Vlado to decide]`
-- The bibliography entries are kept in English. If the publisher wants Bulgarian bibliography entries, that is a separate decision. `[CHECK]`
+- Book and article titles mentioned in running text are translated only if a confirmed Bulgarian edition exists (see `glossary.md`); otherwise keep the English title in italics and optionally add a Bulgarian rendering in brackets at first mention.
+- The bibliography entries are kept in English.
 
 ## 3. Contents, index, page numbers
 
@@ -31,11 +31,11 @@ Status: **draft, not yet approved.**
 
 ## 5. Bulgarian typography
 
-- Quotation marks: „...“ (Bulgarian style). Nested quotes: „... ‚...‘ ...“. `[CHECK: Vlado to confirm nested style]`
+- Quotation marks: „...“ (Bulgarian style). Nested quotes: „... «...» ...“ (angle quotes / guillemets).
 - Dash: use the em dash „—“ with spaces, as Bulgarian typography does, for parenthetical dashes. Keep en dash „–“ for ranges (pp. 17–19).
 - Ellipsis: … (single character), as in the source.
 - Apostrophes in English citations stay as in the source.
-- Foreign terms stay in italics and in their original spelling: *a priori*, *Handeln*, *ceteris paribus*, *wertfrei*, *Festschrift*, *laissez-faire*, *idem*, *ibid.*
+- Foreign terms stay in italics and in their original spelling: *a priori*, *Handeln*, *ceteris paribus*, *wertfrei*, *Gedenkschrift*, *idem*, *ibid.* (*Festschrift* → „юбилеен сборник“; *laissez-faire* → „свобода на инициативата“, with *(*laissez-faire*)* at first mention.)
 - Titles of books and journals in running text: italics, as in the English.
 - Numbers: follow Bulgarian usage in running text; keep numbers in citations as printed.
 
